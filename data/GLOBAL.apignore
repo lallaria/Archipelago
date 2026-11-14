@@ -5,6 +5,8 @@
 __MACOSX
 .DS_Store
 __pycache__
+.claude
+test
 
 # Unneeded files
 /archipelago.json
